@@ -1,0 +1,101 @@
+GIT E Git Hub
+
+São ferramentas muito utilizadas
+ferramentas fáceis para gerenciar os projetos
+
+
+
+Git
+Sistema de controle de versão de arquivos - + produtividade, várias pessoas modificando o mesmo projeto.
+
+Histórico de modificações
+
+Desfazer alterações
+
+Todas essas modificações são local - não consegue compartilhar com outras pessoas, por isso o git Hub para conseguir compartilhar suas modificações com outras pessoas
+
+
+
+git status - mostra os arquivos que tem modificações
+
+
+
+Git Hub
+
+hospeda o projeto para que outras pessoas possam acessar as modificações
+
+
+Porque o Git é uma ferramenta importante?
+Trabalho em equipe
+Segurança
+Gestão de Mudanças
+
+"Factory" significa fábrica em inglês
+
+compartilhamento de forma simples e segura.
+
+
+CONCEITOS DO GIT
+
+Repositório: Local onde os arquivos ficam armazenado - 	que nada mais são que os diretórios que você cria.
+
+Branch: Ramificações do código original. São cópias que as pessoas podem modificar sem afetar o código original.
+
+
+Branch principal - Master - podemos dizer que é o código que está em produção
+pode encontrar tbm com o nome Main - é a mesma coisa que master.
+
+
+commit - é quando vc juntas várias modificações e salva no git - esse salvamento chama-se commit - ai depois que vc junta todos esses commit vc faz o push
+
+
+Merge: Junção do código da sua branch com o código master
+
+Push: “empurra”  os commits para o github (remote)
+	3 passos:
+git add
+git commit
+git push
+
+Pulll: “puxa” as atualizações do código
+
+
+Clone
+	Cópia local de um repositório remoto (GitHub)
+	Consegue alterar o repositório principal
+	Somente com permissão
+
+Fork
+	Cópia de um repositório remoto (GitHub) - não faz para seu computador e sim para sua conta, aí sim você consegue copiar para sua máquina.
+	Consegue fazer modificações SEM AFETAR o repositório principal
+
+
+E o famoso PR?
+Pull Request (GitHub) - Para enviar suas modificações antes de enviar para master - a equipe consegue revisar as suas modificações.
+MR: Merge Request (Gitlab)
+Modificações da branch são enviadas para aprovação para serem margeadas e ficar no código principal
+Bem comum no dia a dia dos Devs
+Nos PRs que fazemos o code review
+
+
+
+extensões terminal windows git - pesquisar??
+
+se o repositório é seu não tem como fazer o fork.
+vc pode clonar. recomenda-se que faça com a opção ssh. O http pode dar algum problema de versão.
+
+git status - para verificar os status do projeto que você está trabalhando
+git add . - vai adicionar tudo que tiver de modificação
+git add ‘nome do arquivo’ - vai adicionar o arquivo especifico
+git add -p - 
+
+git commit -m “descrever o que foi feito”
+
+git push origin main - origin é seu computador - o local da onde você está pegando essas modificações e enviando para main
+não fazer o git push puro
+
+
+Branch
+
+para criar branch - comando: git checkout -b + nome da branch que vc quer criar
+esse comando vc cria a branch e já entra nela diret
